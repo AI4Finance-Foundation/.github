@@ -109,6 +109,8 @@ At AI4Finance Foundation, we deeply value diversity, equity, and inclusion (DEI)
 4. **Education as Empowerment**: Open-source platforms act as dynamic educational tools, allowing enthusiasts to delve deep into the intricacies of FinTech by working with fully functional models.
 5. **Fostering Community Growth and Collaborative Endeavors**
  -->
+
+**Code of Conduct**: AI4Finance Foundation is committed to an open, respectful, and inclusive community. Harassment, discrimination, hate speech, and inappropriate conduct are not tolerated. Violations of this Code of Conduct may result in removal from the community.
  
 **Disclaimer**: The codes provided herein are released for academic purposes. They should not be construed as financial counsel or recommendations for live trading. It is imperative to exercise caution and consult with qualified financial professionals prior to any trading or investment actions.
 
