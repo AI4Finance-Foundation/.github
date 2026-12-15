@@ -22,6 +22,7 @@ For collaboration opportunities, including research partnerships, open-source ec
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-AI4Finance-0077B5)](https://www.linkedin.com/company/ai4finance-foundation)
 [![AI4Finance-Foundation on GitRanks: org rank #436 · top 0.5%](https://gitranks.com/badge/org/AI4Finance-Foundation/rank.svg?scheme=violet)](https://gitranks.com/org/AI4Finance-Foundation)
 [![AI4Finance-Foundation on GitRanks: stars 62.8k · 39 repos](https://gitranks.com/badge/org/AI4Finance-Foundation/stars.svg?scheme=violet)](https://gitranks.com/org/AI4Finance-Foundation)
+[![AI4Finance-Foundation on GitRanks: 1k+ ★ repos 8](https://gitranks.com/badge/org/AI4Finance-Foundation/popular-repos.svg?scheme=violet)](https://gitranks.com/org/AI4Finance-Foundation)
 [![AI4Finance-Foundation on GitRanks: contributors 107 in 12 mo · 12 countries](https://gitranks.com/badge/org/AI4Finance-Foundation/contributors.svg?scheme=classic)](https://gitranks.com/org/AI4Finance-Foundation)
 </div>
 
