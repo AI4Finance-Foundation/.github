@@ -20,7 +20,9 @@ For collaboration opportunities, including research partnerships, open-source ec
 [![Email](https://img.shields.io/badge/Email-contact%40ai4finance.org-red)](mailto:contact@ai4finance.org)
 [![Twitter](https://img.shields.io/badge/Twitter-@AI4FinanceFound-1DA1F2)](https://twitter.com/AI4FinanceFound)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-AI4Finance-0077B5)](https://www.linkedin.com/company/ai4finance-foundation)
-
+[![AI4Finance-Foundation on GitRanks: org rank #436 · top 0.5%](https://gitranks.com/badge/org/AI4Finance-Foundation/rank.svg?scheme=violet)](https://gitranks.com/org/AI4Finance-Foundation)
+[![AI4Finance-Foundation on GitRanks: stars 62.8k · 39 repos](https://gitranks.com/badge/org/AI4Finance-Foundation/stars.svg?scheme=violet)](https://gitranks.com/org/AI4Finance-Foundation)
+[![AI4Finance-Foundation on GitRanks: contributors 107 in 12 mo · 12 countries](https://gitranks.com/badge/org/AI4Finance-Foundation/contributors.svg?scheme=classic)](https://gitranks.com/org/AI4Finance-Foundation)
 </div>
 
 ### 🌟 News
@@ -31,16 +33,16 @@ Inspired by the philosophy “Be water, my friend,” the project began with jus
 
 
 ### 🏆 Key Achievements
-
+[![AI4Finance-Foundation on GitRanks: organization](https://gitranks.com/badge/org/AI4Finance-Foundation/org-card.svg)](https://gitranks.com/org/AI4Finance-Foundation)
 | Metric | Value |
 |--------|-------|
 | 🌐 **Page Views** | 30+ Million |
 | 📥 **Total Downloads** | 500,000+ |
-| ⭐ **Total GitHub Stars** | **60,000** |
+| ⭐ **Total GitHub Stars** | **63,000** |
 | 🍴 **Total Forks** | **10,196** |
 | 👥 **Monthly Active Users** | 200,000+ |
 | 📦 **Total Repositories** | **42** |
-| 🏅 **GitHub Ranking** | #268 among [10,000 organizations worldwide](https://gitstar-ranking.com/organizations?page=3) |
+| 🏅 **GitHub Ranking** | #436 among [800k organizations worldwide](https://gitranks.com/org/ai4finance-foundation) |
 
 ## 🚀 Featured Projects
 
@@ -61,6 +63,10 @@ Inspired by the philosophy “Be water, my friend,” the project began with jus
  -->
  
 ## 🌐 Community & Engagement
+
+
+![Visitors](https://api.visitorbadge.io/api/VisitorHit?user=AI4Finance-Foundation&repo=profile&countColor=%23B17A)
+[![](https://dcbadge.limes.pink/api/server/trsr8SXpW5?cb=1)](https://discord.gg/trsr8SXpW5)
 - **Followers**: 6,800+
 - **Discord Members**: 3,800+
 - **Contributors & Users**: 10k+
@@ -68,10 +74,8 @@ Inspired by the philosophy “Be water, my friend,” the project began with jus
 - **Active Repositories**: 42
 - **Open Issues**: 500+ (community engagement)
 - **Total Commits**: 10,000+
+  [![AI4Finance-Foundation on GitRanks: active contributors per month](https://gitranks.com/badge/org/AI4Finance-Foundation/contributors-chart.svg)](https://gitranks.com/org/AI4Finance-Foundation)
   
-![Visitors](https://api.visitorbadge.io/api/VisitorHit?user=AI4Finance-Foundation&repo=profile&countColor=%23B17A)
-[![](https://dcbadge.limes.pink/api/server/trsr8SXpW5?cb=1)](https://discord.gg/trsr8SXpW5)
-
 <p align="center">
   <img width="1200" alt="Top 30 Contributor Countries in AI4Finance" src="https://github.com/user-attachments/assets/33c4c9e0-be9c-4c1d-891a-9eaa2341d530" />
 </p>
